@@ -1,7 +1,7 @@
 Polaris 实时计算平台  
 
 包括 
-* file Ingest to ck
+* File Ingest to ck
 * flume to ck,elasticsearch
 * spark structed streaming  to  ck,hive
 * flink to ck  
